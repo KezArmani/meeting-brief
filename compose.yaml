@@ -1,0 +1,61 @@
+x-backend: &backend
+  build:
+    context: .
+    target: backend
+  environment: &backend-environment
+    DATABASE_URL: postgresql://meeting_app:meeting_local_password@db:5432/meeting_brief
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: meeting_brief
+      POSTGRES_USER: meeting_app
+      POSTGRES_PASSWORD: meeting_local_password
+    volumes:
+      - meetings_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meeting_app -d meeting_brief"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  init:
+    <<: *backend
+    command: ["python", "-m", "backend.db"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      init:
+        condition: service_completed_successfully
+
+  worker:
+    <<: *backend
+    command: ["python", "-m", "backend.worker"]
+    environment:
+      <<: *backend-environment
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    depends_on:
+      init:
+        condition: service_completed_successfully
+
+  frontend:
+    build:
+      context: .
+      target: frontend
+    environment:
+      MEETING_API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_started
+
+volumes:
+  meetings_data:

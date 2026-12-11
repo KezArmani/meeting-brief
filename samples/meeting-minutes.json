@@ -1,0 +1,164 @@
+{
+  "01-customer-portal-launch.mp3": {
+    "title": "Customer Portal Launch",
+    "summary": "The team reviewed readiness for Monday's portal launch. Testing went well, but password reset tickets could stretch support capacity. The team agreed to start with 50 existing customers and track login issues before expanding access.",
+    "decisions": [
+      "Open the portal to 50 existing customers on Monday."
+    ],
+    "action_items": [
+      {
+        "task": "Send Leah the list of 50 existing customers.",
+        "owner": "Ben",
+        "due": "Friday noon"
+      },
+      {
+        "task": "Publish the portal help page.",
+        "owner": "Priya",
+        "due": "Friday"
+      },
+      {
+        "task": "Send the portal invitations.",
+        "owner": "Leah",
+        "due": "Monday morning"
+      },
+      {
+        "task": "Post the first login report.",
+        "owner": "Nina",
+        "due": "Wednesday afternoon"
+      }
+    ]
+  },
+  "02-stock-count-pilot.mp3": {
+    "title": "Stock Count Pilot",
+    "summary": "After the last stock count lost almost an hour, the team agreed to trial handheld scanners in aisle three. They will replace damaged shelf labels and record the count time and any mismatches.",
+    "decisions": [
+      "Run a handheld scanner pilot in aisle three on Thursday morning."
+    ],
+    "action_items": [
+      {
+        "task": "Check aisle three for missing shelf-label codes and send them to Grace.",
+        "owner": "Owen",
+        "due": "By three, after lunch"
+      },
+      {
+        "task": "Print replacement shelf labels and put them up.",
+        "owner": "Grace",
+        "due": "Print today and install before Thursday"
+      },
+      {
+        "task": "Create and share a sheet to record count time and any mismatches.",
+        "owner": "Ella",
+        "due": "Tomorrow morning"
+      },
+      {
+        "task": "Book both handheld scanners.",
+        "owner": "Daniel",
+        "due": "Wednesday"
+      },
+      {
+        "task": "Show the morning team how to use the scanners.",
+        "owner": "Daniel",
+        "due": "Before the Thursday count"
+      }
+    ]
+  },
+  "03-training-rollout.mp3": {
+    "title": "Training Rollout",
+    "summary": "The team scheduled two short reporting training sessions to reach the day and night shifts while maintaining floor coverage. They agreed on who would prepare the materials, organise attendance and follow up on anyone who needs a catch-up session.",
+    "decisions": [
+      "Run two 30-minute reporting training sessions, one on Tuesday afternoon and one on Thursday morning."
+    ],
+    "action_items": [
+      {
+        "task": "Shorten the practice exercise and send the revised slides to everyone.",
+        "owner": "Aisha",
+        "due": "Monday"
+      },
+      {
+        "task": "Book the room for both sessions and send calendar invitations.",
+        "owner": "Leo",
+        "due": "Friday"
+      },
+      {
+        "task": "Pull the attendee list from the rota and send it to Leo.",
+        "owner": "Sophie",
+        "due": "Thursday afternoon"
+      },
+      {
+        "task": "Check both registers, send Hannah the attendance record and flag anyone who needs a catch-up session.",
+        "owner": "Marcus",
+        "due": "Friday next week"
+      }
+    ]
+  },
+  "04-dashboard-release.mp3": {
+    "title": "Dashboard Release",
+    "summary": "The live feed still drops some returns, while the overnight totals match the figures Finance signed off. The team agreed to use overnight totals for Friday's release and make the refresh time visible. Publication depends on Ethan confirming the totals match.",
+    "decisions": [
+      "Use overnight totals for Friday's dashboard release.",
+      "Revisit using live data once the returns feed is reliable."
+    ],
+    "action_items": [
+      {
+        "task": "Add the last refresh time above the main chart and send a preview.",
+        "owner": "Chloe",
+        "due": "Wednesday"
+      },
+      {
+        "task": "Compare the dashboard totals with the Finance export and post the results.",
+        "owner": "Ethan",
+        "due": "Thursday morning"
+      },
+      {
+        "task": "Write a short note explaining when the totals update.",
+        "owner": "Ruby",
+        "due": "Thursday afternoon"
+      },
+      {
+        "task": "Publish the dashboard once Ethan confirms the totals match.",
+        "owner": "Jack",
+        "due": "Friday morning"
+      },
+      {
+        "task": "Put the live data discussion on the agenda.",
+        "owner": null,
+        "due": "Next week's meeting"
+      }
+    ]
+  },
+  "05-supplier-renewal.mp3": {
+    "title": "Supplier Renewal",
+    "summary": "The stationery supplier offered to keep prices unchanged for a year, but three late deliveries this quarter prompted the team to explore alternatives. They agreed to seek a three-month extension at current prices and compare the written offer with quotes from two other suppliers.",
+    "decisions": [
+      "Seek a three-month extension at current prices.",
+      "Review the supplier's written offer alongside the other quotes next Wednesday."
+    ],
+    "action_items": [
+      {
+        "task": "Request quotes from two alternative suppliers and send Ivy a comparison.",
+        "owner": "Sara",
+        "due": "Next Tuesday"
+      },
+      {
+        "task": "Record the dates and costs of the late deliveries and send the details to Sara.",
+        "owner": "Adam",
+        "due": "Friday"
+      },
+      {
+        "task": "Check if the extension needs fresh approval and tell the team.",
+        "owner": "Beth",
+        "due": "Thursday"
+      },
+      {
+        "task": "Call the current supplier and request a three-month extension at current prices.",
+        "owner": "Hugo",
+        "due": "Tomorrow"
+      },
+      {
+        "task": "Get the current supplier's extension offer in writing.",
+        "owner": "Hugo",
+        "due": "Friday"
+      }
+    ]
+  }
+}
